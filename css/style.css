@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+}
+
+#page {
+    max-width: 850px;
+    padding: 20px;
+    margin: 0 auto;
+}
+
+nav {
+    background-color: #f8f9fa;
+    padding: 10px;
+    border-bottom: 1px solid #dee2e6;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+nav a {
+    margin-right: 15px;
+    text-decoration: none;
+    color: #343a40;
+}
+
+nav a:hover {
+    color: #007bff;
+}
+
+h1 {
+    margin: 20px 0;
+    text-align: center;
+    color: #343a40;
+}
+
+#users-section,
+#add-section,
+#delete-section,
+#update-section {
+    margin-top: 20px;
+    text-align: center;
+}
+
+#load-users-btn,
+#add-user-btn,
+#delete-user-btn,
+#update-user-btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+#load-users-btn:hover,
+#add-user-btn:hover,
+#delete-user-btn:hover,
+#update-user-btn:hover {
+    background-color: #0056b3;
+}
+
+#load-users-btn:active,
+#add-user-btn:active,
+#delete-user-btn:active,
+#update-user-btn:active {
+    background-color: #004085;
+}
+
+#users-count {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #555;
+}
+
+#users-list {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.user-card {
+    background-color: white;
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+    padding: 15px;
+    width: 250px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+
+.user-card h3 {
+    margin: 10px 0;
+    font-size: 18px;
+    color: #007bff;
+}
+
+.user-card p {
+    margin: 5px 0;
+    color: #555;
+}
+
+#form-message,
+#update-form-message,
+#delete-form-message {
+    color: green;
+    margin-top: 15px;
+}
+
+#error-message,
+#error-form-message,
+#update-error-form-message,
+#delete-error-form-message {
+    color: red;
+    margin-top: 15px;
+}
+
+#add-user-form,
+#delete-user-form,
+#update-user-form {
+    width: 300px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#add-user-form label,
+#delete-user-form label,
+#update-user-form label {
+    font-weight: bold;
+}
+
+#add-user-form input,
+#delete-user-form input,
+#update-user-form input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}

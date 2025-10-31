@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Test API Utilisateur</title>
+        <link rel="stylesheet" href="./css/style.css" />
+        <script src="https://kit.fontawesome.com/682150bb20.js" crossorigin="anonymous"></script>
+    </head>
+    <body>
+        <div id="page">
+            <nav>
+                <a href="./index.html">utilisateurs <i class="fa-solid fa-users"></i></a>
+                <a href="./add_user.html">Ajouter <i class="fa-solid fa-user-plus"></i></a>
+                <a href="./update_user.html">Modifier <i class="fa-solid fa-user-pen"></i></a>
+                <a href="./delete_user.html">Supprimer <i class="fa-solid fa-user-minus"></i></a>
+            </nav>
+            <h1>Test API Utilisateur</h1>
+            <section id="add-section">
+                <form id="add-user-form">
+                    <h2>Ajouter un utilisateur</h2>
+                    <label for="add-user-id">ID :</label>
+                    <input type="text" id="add-user-id" name="id" placeholder="Entrez un numéro d'identifiant valide" required />
+                    <label for="add-user-nom">Nom :</label>
+                    <input type="text" id="add-user-nom" name="nom" placeholder="Entrez le nom" required />
+                    <label for="add-user-prenom">Prénom :</label>
+                    <input type="text" id="add-user-prenom" name="prenom" placeholder="Entrez le prénom" required />
+                    <label for="add-user-email">Email :</label>
+                    <input type="email" id="add-user-email" name="email" placeholder="Entrez l'email" required />
+                    <button type="submit" id="add-user-btn">Ajouter</button>
+                </form>
+                <div id="form-message"></div>
+                <div id="error-form-message"></div>
+            </section>
+        </div>
+
+        <script src="./js/users.js"></script>
+    </body>
+</html>

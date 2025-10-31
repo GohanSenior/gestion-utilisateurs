@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Test API Utilisateur</title>
+        <link rel="stylesheet" href="./css/style.css" />
+        <script src="https://kit.fontawesome.com/682150bb20.js" crossorigin="anonymous"></script>
+    </head>
+    <body>
+        <div id="page">
+            <nav>
+                <a href="./index.html">utilisateurs <i class="fa-solid fa-users"></i></a>
+                <a href="./add_user.html">Ajouter <i class="fa-solid fa-user-plus"></i></a>
+                <a href="./update_user.html">Modifier <i class="fa-solid fa-user-pen"></i></a>
+                <a href="./delete_user.html">Supprimer <i class="fa-solid fa-user-minus"></i></a>
+            </nav>
+            <h1>Test API Utilisateur</h1>
+            <section id="update-section">
+                <form id="update-user-form">
+                    <h2>Modifier un utilisateur</h2>
+                    <label for="update-user-id">ID :</label>
+                    <input type="text" id="update-user-id" name="id" placeholder="Entrez le numéro d'identifiant de l'utilisateur" required />
+                    <label for="update-user-nom">Nom :</label>
+                    <input type="text" id="update-user-nom" name="nom" placeholder="Entrez le nouveau nom" required />
+                    <label for="update-user-prenom">Prénom :</label>
+                    <input type="text" id="update-user-prenom" name="prenom" placeholder="Entrez le nouveau prénom" required />
+                    <label for="update-user-email">Email :</label>
+                    <input type="email" id="update-user-email" name="email" placeholder="Entrez le nouvel email" required />
+                    <button type="submit" id="update-user-btn">Modifier</button>
+                </form>
+                <div id="update-form-message"></div>
+                <div id="update-error-form-message"></div>
+            </section>
+        </div>
+
+        <script src="./js/users.js"></script>
+    </body>
+</html>
